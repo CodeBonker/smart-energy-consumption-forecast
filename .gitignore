@@ -18,3 +18,4 @@ data/raw/Data Smart Meter.csv
 
 # (Optional) Specifically exclude a file if needed
 # !data/raw/README.md
+data/interim/*.csv
